@@ -1,0 +1,52 @@
+{
+  "status": "passed",
+  "histories_per_policy": 256,
+  "ledger_rows": 17408,
+  "history_totals": 1024,
+  "trace_rows": 1008,
+  "zero_imposed_events": {
+    "imposed_jumps": 0,
+    "imposed_reversals": 0,
+    "imposed_onsets": 0,
+    "scheduled_reversals": 0
+  },
+  "archived_seed_14101_reconciled": true,
+  "pre_refactor_parity": {
+    "A": {
+      "accounts": 4,
+      "trace_rows": 240,
+      "status": "passed"
+    },
+    "B": {
+      "accounts": 4,
+      "trace_rows": 124,
+      "status": "passed"
+    },
+    "C": {
+      "accounts": 4,
+      "trace_rows": 319,
+      "status": "passed"
+    },
+    "A_prior": {
+      "accounts": 4,
+      "trace_rows": 240,
+      "status": "passed"
+    }
+  },
+  "D_timing": {
+    "status": "passed",
+    "quiet_open_and_midday": true,
+    "opening_gap_routes": true,
+    "repeated_intraday_alerts": true,
+    "close_accept_and_refuse": true,
+    "uses_close_price_variance_inventory_and_next_daily_network": true,
+    "no_expiry_trade": true,
+    "future_quotes_do_not_change_prior_decisions": true
+  },
+  "shared_initial_inventory_fees_and_overnight": "passed",
+  "fees_stock_gain_and_payoff": "passed",
+  "scheduled_alert_closing_and_expiry_rules": "passed",
+  "bootstrap_draws": 5000,
+  "saved_ledger_scores_and_intervals": "passed",
+  "locked_manifest_sha256": "84bfec2601d92ab83eec90ac996de69be3521fa81b08e24733dc50ea7630e876"
+}

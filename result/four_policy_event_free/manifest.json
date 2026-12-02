@@ -1,0 +1,118 @@
+{
+  "title": "Four policies on event-free Monte Carlo",
+  "seed": 15101,
+  "regression_seed": 14101,
+  "histories": 256,
+  "issues": 17,
+  "sessions": 510,
+  "market": {
+    "annual_arithmetic_drift": 0.0,
+    "annual_variance_calm": 0.04,
+    "annual_variance_high": 0.16,
+    "daily_probability_calm_to_high": 0.035,
+    "daily_probability_high_to_calm": 0.16,
+    "initially_high_probability": 0.1794871794871795,
+    "daily_variance_share_overnight": 0.3,
+    "daily_variance_share_session": 0.7,
+    "daily_event_probability": 0.0,
+    "opening_share_of_events": 0.35,
+    "positive_share_of_events": 0.5,
+    "extreme_share_of_events": 0.08,
+    "ordinary_absolute_simple_return": [
+      0.04,
+      0.12
+    ],
+    "extreme_absolute_simple_return": [
+      0.2,
+      0.3
+    ],
+    "intraday_start_minute_inclusive": [
+      30,
+      250
+    ],
+    "full_reversal_share_of_events": 0.5,
+    "reversal_delay_minutes_inclusive": [
+      20,
+      120
+    ]
+  },
+  "imposed_events": {
+    "imposed_jumps": 0,
+    "imposed_reversals": 0,
+    "imposed_onsets": 0,
+    "scheduled_reversals": 0
+  },
+  "contract": {
+    "spot": 100.0,
+    "strike": 100.0,
+    "variance": 0.04,
+    "days": 30,
+    "year_per_day": 0.0027397260273972603,
+    "fee_rate": 0.001
+  },
+  "weights": {
+    "holdings_sha256": "65facb8c039f156e31b4fbedce7b8f40447a35af713b4ecfa79f0795b580a3a4",
+    "gates_sha256": "31b60ebbef1edbfc87321721b443e05b3ae8ddfa984307942a618153b9200f2c"
+  },
+  "thresholds": {
+    "gate1": 0.07419904321432114,
+    "gate2": 0.5,
+    "move": 0.0075,
+    "loss": 0.35,
+    "mismatch_band": 0.15,
+    "severe": 0.05
+  },
+  "schedule": {
+    "fixed_auto": [
+      0,
+      195
+    ],
+    "daily_close": [
+      390
+    ],
+    "final": [
+      0,
+      195
+    ],
+    "close_anchored": [
+      390
+    ]
+  },
+  "trace": {
+    "rule": "First issue, largest absolute observed opening gap over sessions 1\u201328. Ties in time then history order.",
+    "issue": 1,
+    "history": 4,
+    "day": 4,
+    "open_day": 5,
+    "first_minute": 350,
+    "last_minute": 390,
+    "onset": 390,
+    "reversal": 390,
+    "include_close": true,
+    "following_open_minutes": 211,
+    "gap_space": 22,
+    "opening_return": 0.03576127536732754
+  },
+  "bootstrap": {
+    "seed": 15102,
+    "draws": 5000,
+    "unit": "paired complete 17-issue history"
+  },
+  "shared_entry": "Flat at C0, execute one common holdings target using C0 price and observed variance. Entry fee in each book.",
+  "close_clock": "Across an issue with sessions 0\u201329, Cj for j=1..30 is minute 390 of session j-1. C0 is the previous close.",
+  "features": "Intraday session k uses network k. At Cj, use network j with the observed close and current variance; time remaining is (30-j)/365.",
+  "execution": "Same-quote execution, including decision closes. Fees are 0.1% of executed turnover; zero-size orders do not fill.",
+  "settlement": "C30 marks stock and pays the option once, no C30 trade for the expiring issue. New issue opens independently.",
+  "loss": "Equal-notional sum of 17 normalized expiry losses after fees and before premium.",
+  "contrasts": [
+    "D-B",
+    "D-C",
+    "A-B"
+  ],
+  "versions": {
+    "python": "3.12.14",
+    "torch": "2.7.1+cpu",
+    "pandas": "3.0.1",
+    "numpy": "2.3.5"
+  }
+}

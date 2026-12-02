@@ -1,0 +1,34 @@
+{
+  "pre_refactor": {
+    "A": {
+      "accounts": 4,
+      "trace_rows": 240,
+      "status": "passed"
+    },
+    "B": {
+      "accounts": 4,
+      "trace_rows": 124,
+      "status": "passed"
+    },
+    "C": {
+      "accounts": 4,
+      "trace_rows": 319,
+      "status": "passed"
+    },
+    "A_prior": {
+      "accounts": 4,
+      "trace_rows": 240,
+      "status": "passed"
+    }
+  },
+  "D": {
+    "status": "passed",
+    "quiet_open_and_midday": true,
+    "opening_gap_routes": true,
+    "repeated_intraday_alerts": true,
+    "close_accept_and_refuse": true,
+    "uses_close_price_variance_inventory_and_next_daily_network": true,
+    "no_expiry_trade": true,
+    "future_quotes_do_not_change_prior_decisions": true
+  }
+}

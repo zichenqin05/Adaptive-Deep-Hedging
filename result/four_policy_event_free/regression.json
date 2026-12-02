@@ -1,0 +1,15 @@
+{
+  "seed": 14101,
+  "es95": {
+    "daily_close": 68.05966833382094,
+    "final": 63.510162329764555
+  },
+  "old_history_ledger_parity": "passed",
+  "realized_calendar": {
+    "imposed_jumps": 0,
+    "imposed_reversals": 0,
+    "imposed_onsets": 0,
+    "scheduled_reversals": 0
+  },
+  "wall_seconds": 155.79841030000534
+}

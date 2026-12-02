@@ -1,0 +1,5 @@
+# The archived manifest and replay evidence are checked byte-for-byte.
+result/** -text
+*.pt binary
+*.npz binary
+*.pdf binary

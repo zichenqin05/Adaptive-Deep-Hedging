@@ -1,0 +1,94 @@
+{
+  "manifest_sha256": "84bfec2601d92ab83eec90ac996de69be3521fa81b08e24733dc50ea7630e876",
+  "issue_audits": [
+    {
+      "issue": 1,
+      "proposals": 71902,
+      "fills": 44764
+    },
+    {
+      "issue": 2,
+      "proposals": 71994,
+      "fills": 45267
+    },
+    {
+      "issue": 3,
+      "proposals": 74348,
+      "fills": 45450
+    },
+    {
+      "issue": 4,
+      "proposals": 71675,
+      "fills": 44774
+    },
+    {
+      "issue": 5,
+      "proposals": 72573,
+      "fills": 45304
+    },
+    {
+      "issue": 6,
+      "proposals": 72108,
+      "fills": 44363
+    },
+    {
+      "issue": 7,
+      "proposals": 72690,
+      "fills": 45193
+    },
+    {
+      "issue": 8,
+      "proposals": 74204,
+      "fills": 45396
+    },
+    {
+      "issue": 9,
+      "proposals": 73395,
+      "fills": 46299
+    },
+    {
+      "issue": 10,
+      "proposals": 73845,
+      "fills": 45896
+    },
+    {
+      "issue": 11,
+      "proposals": 73606,
+      "fills": 47281
+    },
+    {
+      "issue": 12,
+      "proposals": 74400,
+      "fills": 46411
+    },
+    {
+      "issue": 13,
+      "proposals": 72702,
+      "fills": 44837
+    },
+    {
+      "issue": 14,
+      "proposals": 75033,
+      "fills": 46281
+    },
+    {
+      "issue": 15,
+      "proposals": 71165,
+      "fills": 43298
+    },
+    {
+      "issue": 16,
+      "proposals": 74450,
+      "fills": 46206
+    },
+    {
+      "issue": 17,
+      "proposals": 74234,
+      "fills": 46206
+    }
+  ],
+  "frozen_hashes_verified": true,
+  "fresh_seed_verified": true,
+  "shared_quote_arrays": true,
+  "wall_seconds": 188.2003951000006
+}

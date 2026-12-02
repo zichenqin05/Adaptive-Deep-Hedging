@@ -1,0 +1,47 @@
+{
+  "histories": 256,
+  "issues": 17,
+  "sessions": 510,
+  "market_seed": 14101,
+  "market": {
+    "annual_arithmetic_drift": 0.0,
+    "annual_variance_calm": 0.04,
+    "annual_variance_high": 0.16,
+    "daily_probability_calm_to_high": 0.035,
+    "daily_probability_high_to_calm": 0.16,
+    "initially_high_probability": 0.1794871794871795,
+    "daily_variance_share_overnight": 0.3,
+    "daily_variance_share_session": 0.7,
+    "daily_event_probability": 0.0,
+    "opening_share_of_events": 0.35,
+    "positive_share_of_events": 0.5,
+    "extreme_share_of_events": 0.08,
+    "ordinary_absolute_simple_return": [
+      0.04,
+      0.12
+    ],
+    "extreme_absolute_simple_return": [
+      0.2,
+      0.3
+    ],
+    "intraday_start_minute_inclusive": [
+      30,
+      250
+    ],
+    "full_reversal_share_of_events": 0.5,
+    "reversal_delay_minutes_inclusive": [
+      20,
+      120
+    ]
+  },
+  "bootstrap": {
+    "seed": 14102,
+    "draws": 5000,
+    "unit": "whole matched 17-issue history"
+  },
+  "dh_sha256": "65facb8c039f156e31b4fbedce7b8f40447a35af713b4ecfa79f0795b580a3a4",
+  "gates_sha256": "31b60ebbef1edbfc87321721b443e05b3ae8ddfa984307942a618153b9200f2c",
+  "baseline": "Original daily closing-price DH",
+  "challenger": "Existing final adaptive DH",
+  "comparison": "Same seed and underlying random draws as final_daily_close. No imposed jumps or reversals."
+}

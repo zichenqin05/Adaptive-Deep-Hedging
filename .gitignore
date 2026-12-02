@@ -1,0 +1,6 @@
+/.dependencies/
+/run-output/
+/.venv/
+/.ipynb_checkpoints/
+__pycache__/
+*.py[cod]

@@ -1,0 +1,9 @@
+numpy==2.3.5
+pandas==3.0.1
+scipy==1.17.0
+torch==2.7.1
+matplotlib==3.11.2
+psutil==7.2.2
+nbformat==5.11.1
+nbclient>=0.10,<1
+ipykernel>=6,<8

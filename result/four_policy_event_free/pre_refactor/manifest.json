@@ -1,0 +1,6 @@
+{
+  "seed": 15001,
+  "histories": 4,
+  "clock": "shared C0 for A,B,C; separately archived A no-entry control",
+  "source": "Before code reorganization"
+}
