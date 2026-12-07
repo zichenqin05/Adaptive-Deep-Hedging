@@ -1,0 +1,2 @@
+adaptive_es95,daily_close_es95,es95_difference,improvement_percent,paired_lower,paired_upper,mean_loss_difference,hits_10_percent,supports_improvement,supports_deterioration,fee_difference_per_issue,call_difference_per_issue
+63.510162329764555,68.05966833382094,-4.549506004056383,6.684584446903033,-6.637990158099762,-2.696072987459988,-1.3336602628412706,False,True,False,-0.08998522051530922,80.3892463235294

@@ -47,3 +47,22 @@ The four commands above share the default `run-output/four_policy_event_free/` d
 | Original two-head gate checkpoint | `31b60ebbef1edbfc87321721b443e05b3ae8ddfa984307942a618153b9200f2c` |
 
 The reference manifest records Python 3.12.14, PyTorch 2.7.1+cpu, NumPy 2.3.5 and pandas 3.0.1. A short checkout path can help Windows installations where PyTorch wheel paths exceed the filesystem limit. The archived jump-and-reversal manifest records the digest of `scripts/general_nn.py` at the earlier upstream revision `b78847e971becc34a1ec5640ee2d51288c96e249` with Windows line endings. Both upstream revisions contain the same holdings checkpoint bytes. The replay models same-quote fills and observable variance. It excludes the premium, spread, slippage and terminal stock liquidation costs.
+
+## Reproduce the jump/reversal and fixed-budget comparisons
+
+Install the same Python dependencies and frozen checkpoints described above. From the repository root, run:
+
+```sh
+PYTHONPATH=src python -B -u -m experiments.paper_p0 smoke event_free
+PYTHONPATH=src python -B -u -m experiments.paper_p0 smoke stress
+PYTHONPATH=src python -B -u -m experiments.paper_p0 run event_free
+PYTHONPATH=src python -B -u -m experiments.paper_p0 run stress
+PYTHONPATH=src python -B -u -m experiments.paper_p1 smoke
+PYTHONPATH=src python -B -u -m experiments.paper_p1 run
+```
+
+P0 uses market seed 14101, bootstrap seed 14102, and 256 matched 17-contract histories in each market. The stress replay runs Original daily close and Close-anchored adaptive on the generated quotes. It reuses the archived Basic adaptive contract ledgers after verifying the market hashes and checking ledger parity. The synthetic per-issue ledgers and archived aggregate comparisons in `result/` are replay inputs.
+
+P1 requires both P0 verification files. It calibrates the threshold policy on 64 histories at seed 261201 and tests both complete timing and approval rules on 256 fresh 17-contract histories at seed 261202. For each of the 4,352 test contracts per policy, the replay checks 85 actual network requests, consisting of one entry, 29 closing requests, and 55 intraday requests. The paired bootstrap uses seed 261203.
+
+Keep the default output paths so P1 can find P0's verification files. Both experiments save resumable checkpoints and verification files under `result/paper_p0_jump_extension/` and `result/paper_p1_call_budget/`. Use `--dh-root` if the upstream checkpoint checkout is stored elsewhere.
